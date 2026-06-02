@@ -45,6 +45,11 @@
     "remotes":"master"
   },
   {
+    "package": "moalstringdboa",
+    "url": "https://github.com/fdumbioinfo/moalstringdboa",
+    "remotes":"master"
+  },
+  {
     "package": "moal",
     "url": "https://github.com/fdumbioinfo/moal",
     "remotes":"master"
