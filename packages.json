@@ -35,33 +35,53 @@
     "remotes":"master"
   },
   {
-    "package": "moalstringdbdr",
+    "package": "moalstringdbss",
     "url": "https://github.com/fdumbioinfo/moalstringdbdr",
     "remotes":"master"
   },
   {
-    "package": "moalstringdbss",
+    "package": "moalstringdbpt",
     "url": "https://github.com/fdumbioinfo/moalstringdbss",
     "remotes":"master"
   },
   {
-    "package": "moalstringdboa",
+    "package": "moalstringdbbt",
     "url": "https://github.com/fdumbioinfo/moalstringdboa",
     "remotes":"master"
   },
   {
-    "package": "moalstringdbpt",
+    "package": "moalstringdboa",
+    "url": "https://github.com/fdumbioinfo/moalstringdbpt",
+    "remotes":"master"
+  },
+  {
+    "package": "moalstringdbdr",
+    "url": "https://github.com/fdumbioinfo/moalstringdbpt",
+    "remotes":"master"
+  },
+  {
+    "package": "moalstringdbgg",
+    "url": "https://github.com/fdumbioinfo/moalstringdbpt",
+    "remotes":"master"
+  },
+  {
+    "package": "moalstringdbxt",
+    "url": "https://github.com/fdumbioinfo/moalstringdbpt",
+    "remotes":"master"
+  },
+  {
+    "package": "moalstringdbdm",
+    "url": "https://github.com/fdumbioinfo/moalstringdbpt",
+    "remotes":"master"
+  },
+  {
+    "package": "moalstringdbce",
     "url": "https://github.com/fdumbioinfo/moalstringdbpt",
     "remotes":"master"
   },
   {
     "package": "moal",
     "url": "https://github.com/fdumbioinfo/moal",
-    "remotes":"master"
-  },
-  {
-    "package": "uem915",
-    "url": "https://github.com/fdumbioinfo/uem915",
     "remotes":"master"
   }
 ]
